@@ -1,0 +1,9 @@
+streamlit
+ollama
+sentence-transformers
+chromadb
+networkx
+pyvis
+pypdf
+pandas
+plotly
